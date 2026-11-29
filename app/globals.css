@@ -119,3 +119,10 @@ body{font-size:16px}
 
 /* Editorial imagery for public service and company pages */
 .editorial-photo{overflow:hidden;border-radius:4px;aspect-ratio:4/3;background:#e3ece7}.editorial-photo img{width:100%;height:100%;display:block;object-fit:cover}.service-detail.illustrated-service{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center;padding:40px 0;scroll-margin-top:110px}.illustrated-service:nth-child(even) .editorial-photo{order:2}.illustrated-service-copy h3{margin:12px 0 16px;font-size:clamp(25px,2.5vw,36px)}.illustrated-service-copy p{margin-bottom:24px;line-height:1.65}.about-editorial p.muted{color:var(--muted)}.about-focus article{border:0;padding-top:0}.about-focus .editorial-photo{aspect-ratio:16/10;margin-bottom:20px}@media(max-width:800px){.service-detail.illustrated-service,.about-editorial{grid-template-columns:1fr;gap:24px}.illustrated-service:nth-child(even) .editorial-photo{order:0}.service-detail.illustrated-service{padding:28px 0}.editorial-photo{aspect-ratio:16/10}}
+
+/* More prominent company emblem in the public header only */
+.site-header .brand img{width:114px!important;height:99px!important;flex-shrink:0}
+.site-header .header-inner{height:108px}
+@media(max-width:1100px){.site-header .brand img{width:96px!important;height:83px!important}.site-header .header-inner{height:92px}}
+@media(max-width:700px){.site-header .brand img{width:82px!important;height:71px!important}.site-header .header-inner{height:80px}.site-header .brand{gap:6px;min-width:0}.site-header .brand-sub{font-size:9px;padding-left:7px}.site-header .nav.open{top:80px}}
+@media(max-width:380px){.site-header .brand img{width:68px!important;height:59px!important}.site-header .brand-name{font-size:21px}.site-header .brand-sub{font-size:8px}}
